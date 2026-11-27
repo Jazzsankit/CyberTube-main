@@ -265,6 +265,34 @@
         : "News is checked daily.";
     }
 
+    function mergeNews(apiNews, snapshotNews) {
+      const storiesByIdentity = new Map();
+      const stories = [
+        ...(Array.isArray(apiNews.stories) ? apiNews.stories : []),
+        ...(Array.isArray(snapshotNews.stories) ? snapshotNews.stories : []),
+      ];
+
+      stories.forEach((story) => {
+        if (!story || typeof story !== "object") return;
+        const identity = safeArticleUrl(story.link)
+          || `${story.source || ""}:${story.title || ""}`.toLowerCase();
+        if (!storiesByIdentity.has(identity)) storiesByIdentity.set(identity, story);
+      });
+
+      const recentStories = [...storiesByIdentity.values()]
+        .sort((a, b) => {
+          const aDate = Date.parse(a.published || "");
+          const bDate = Date.parse(b.published || "");
+          return (Number.isNaN(bDate) ? 0 : bDate) - (Number.isNaN(aDate) ? 0 : aDate);
+        })
+        .slice(0, 10);
+
+      return {
+        generated_at: apiNews.generated_at || snapshotNews.generated_at,
+        stories: recentStories,
+      };
+    }
+
     function renderStories() {
       const stories = showingAllStories ? allStories : allStories.slice(0, 5);
       newsList.replaceChildren();
@@ -336,12 +364,12 @@
     }
 
     async function loadNews() {
+      let apiNews;
       if (apiBase) {
         try {
           const news = await fetchJson(`${apiBase}/api/news`);
-          if (news.stories && news.stories.length) {
-            showStories(news);
-            return;
+          if (Array.isArray(news.stories) && news.stories.length) {
+            apiNews = news;
           }
         } catch {
           // Use the locally generated snapshot when the Worker has no cached feed.
@@ -349,9 +377,10 @@
       }
 
       try {
-        showStories(await fetchJson("news.json"));
+        const snapshotNews = await fetchJson("news.json");
+        showStories(apiNews ? mergeNews(apiNews, snapshotNews) : snapshotNews);
       } catch {
-        showStories({ stories: [] });
+        showStories(apiNews || { stories: [] });
       }
     }
 
