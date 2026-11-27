@@ -43,7 +43,7 @@ def fetch_entries() -> list[dict]:
     for source, url in RSS_FEEDS:
         try:
             feed = feedparser.parse(url)
-            for entry in feed.entries[:5]:
+            for entry in feed.entries[:10]:
                 published = entry.get("published_parsed") or entry.get("updated_parsed")
                 content = entry.get("summary", "")
                 if not content and entry.get("content"):
@@ -62,7 +62,7 @@ def fetch_entries() -> list[dict]:
             print(f"[warn] {source} feed failed: {exc}")
 
     entries.sort(key=lambda story: story["published"], reverse=True)
-    return [story for story in entries if story["title"] and story["link"]][:5]
+    return [story for story in entries if story["title"] and story["link"]][:10]
 
 
 def shorten_summary(summary: str) -> str:
@@ -98,7 +98,7 @@ Items:
                 model=model,
                 contents=prompt,
                 config={
-                    "max_output_tokens": 900,
+                    "max_output_tokens": 1800,
                     "response_mime_type": "application/json",
                     "response_schema": {
                         "type": "ARRAY",

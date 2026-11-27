@@ -1,11 +1,11 @@
 # CyberKhabar
 
-CyberKhabar is a cybersecurity news homepage with an optional CyberTube video section. The homepage shows five recent stories with short summaries. News updates are handled by a Cloudflare Worker; generating videos is a separate, manual task.
+CyberKhabar is a cybersecurity news homepage with an optional CyberTube video section. The homepage shows recent stories with short summaries. News updates are handled by a Cloudflare Worker; generating videos is a separate, manual task.
 
 ## Features
 
 - One-page interface that switches between **Cyber News** and **CyberTube** without changing the URL.
-- Five recent cybersecurity stories with concise summaries and links to their sources.
+- Five recent cybersecurity stories initially, with an option to see up to five more; concise summaries link to their sources.
 - **Check for latest news** button backed by the Cloudflare Worker.
 - Daily scheduled news refresh through a Cloudflare Cron Trigger.
 - Optional video generation with Gemini narration scripts and generated thumbnails.

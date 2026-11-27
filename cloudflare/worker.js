@@ -75,7 +75,7 @@ async function fetchFeed(source, url) {
 
   const xml = await response.text();
   return [...xml.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item\s*>/gi)]
-    .slice(0, 5)
+    .slice(0, 10)
     .map(([, item]) => {
       const dateText = tagText(item, ["pubDate", "dc:date", "date"]);
       const parsedDate = dateText ? new Date(dateText) : new Date();
@@ -113,7 +113,7 @@ ${input}`;
         body: JSON.stringify({
           contents: [{ parts: [{ text: prompt }] }],
           generationConfig: {
-            maxOutputTokens: 900,
+            maxOutputTokens: 1800,
             responseMimeType: "application/json",
             responseSchema: {
               type: "ARRAY",
@@ -174,7 +174,7 @@ async function refreshNews(env) {
   });
   stories.sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
 
-  const topStories = stories.slice(0, 5);
+  const topStories = stories.slice(0, 10);
   if (!topStories.length) throw new Error("No stories could be fetched from the RSS feeds.");
 
   const summarized = await summarizeStories(topStories, env.GEMINI_API_KEY);

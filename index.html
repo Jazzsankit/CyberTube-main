@@ -134,6 +134,8 @@
     }
     .read-more { display: inline-block; margin-top: .65rem; color: var(--accent); font-size: .86rem; font-weight: 700; text-decoration: none; }
     .read-more:hover { text-decoration: underline; }
+    .see-more-wrap { display: flex; justify-content: center; padding: 0 0 3rem; }
+    #see-more-news { border: 1px solid var(--border); background: var(--surface-raised); color: var(--accent); }
     .empty-state { padding: 2rem 1rem; border: 1px dashed var(--border); border-radius: 12px; color: var(--muted); text-align: center; }
     .video-featured {
       display: grid;
@@ -199,6 +201,9 @@
       </div>
       <p class="status" id="status" role="status" aria-live="polite"></p>
       <div class="news-list" id="news-list" aria-live="polite"></div>
+      <div class="see-more-wrap">
+        <button id="see-more-news" type="button" aria-expanded="false" hidden>See more news</button>
+      </div>
     </section>
     </section>
     <section id="videos-view" class="page-view" aria-labelledby="videos-heading" hidden>
@@ -221,7 +226,7 @@
       <div id="episode-list" class="episode-grid"></div>
     </section>
   </main>
-  <footer>CyberKhabar · Independent cybersecurity news briefing</footer>
+  <footer>CyberKhabar ·  cybersecurity news briefing <small> ©Ankit</small></footer>
   <script src="news-config.js"></script>
   <script>
     const apiBase = (window.CYBERKHABAR_API_BASE || "").replace(/\/+$/, "");
@@ -229,6 +234,7 @@
     const statusText = document.getElementById("status");
     const updatedAt = document.getElementById("updated-at");
     const checkButton = document.getElementById("check-news");
+    const seeMoreButton = document.getElementById("see-more-news");
     const newsView = document.getElementById("news-view");
     const videosView = document.getElementById("videos-view");
     const episodeStatus = document.getElementById("episode-status");
@@ -237,6 +243,8 @@
     const episodeList = document.getElementById("episode-list");
     const pastEpisodesHeading = document.getElementById("past-episodes-heading");
     let episodesLoaded = false;
+    let allStories = [];
+    let showingAllStories = false;
 
     function safeArticleUrl(value) {
       try {
@@ -248,7 +256,17 @@
     }
 
     function showStories(news) {
-      const stories = Array.isArray(news.stories) ? news.stories : [];
+      allStories = Array.isArray(news.stories) ? news.stories : [];
+      showingAllStories = false;
+      renderStories();
+
+      updatedAt.textContent = news.generated_at
+        ? `Last updated ${new Date(news.generated_at).toLocaleString()}`
+        : "News is checked daily.";
+    }
+
+    function renderStories() {
+      const stories = showingAllStories ? allStories : allStories.slice(0, 5);
       newsList.replaceChildren();
       if (!stories.length) {
         const empty = document.createElement("p");
@@ -301,9 +319,9 @@
         newsList.append(article);
       });
 
-      updatedAt.textContent = news.generated_at
-        ? `Last updated ${new Date(news.generated_at).toLocaleString()}`
-        : "News is checked daily.";
+      seeMoreButton.hidden = allStories.length <= 5;
+      seeMoreButton.textContent = showingAllStories ? "Show fewer news" : "See more news";
+      seeMoreButton.setAttribute("aria-expanded", String(showingAllStories));
     }
 
     async function fetchJson(url, options) {
@@ -446,6 +464,11 @@
       } finally {
         checkButton.disabled = false;
       }
+    });
+
+    seeMoreButton.addEventListener("click", () => {
+      showingAllStories = !showingAllStories;
+      renderStories();
     });
 
     loadNews();

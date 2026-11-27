@@ -1,40 +1,75 @@
 {
-  "generated_at": "2026-11-27T07:33:38.434041+00:00",
+  "generated_at": "2026-11-27T18:06:02.649689+00:00",
   "stories": [
     {
-      "source": "The Hacker News",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "published": "2026-11-27T06:04:20+00:00",
-      "summary": "Switzerland reported its first confirmed AI-assisted cyberattacks on critical infrastructure. While no major disruptions occurred, the event highlights the growing threat of AI in targeting essential services."
+      "source": "BleepingComputer",
+      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "published": "2026-11-27T17:06:13+00:00",
+      "summary": "A zero-day vulnerability in the Cacti network platform allows unauthenticated attackers to remotely execute commands. Users should patch immediately to prevent unauthorized system access."
     },
     {
       "source": "The Hacker News",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "published": "2026-11-27T05:48:20+00:00",
-      "summary": "A zero-day vulnerability in the Cacti network monitoring tool allows attackers to execute unauthorized commands remotely. This flaw can be triggered by unauthenticated users, posing a significant security risk."
+      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+      "published": "2026-11-27T16:36:11+00:00",
+      "summary": "Vietnam-linked hackers known as WeaveLotus are targeting Southeast Asian government and military entities to gather intelligence on South China Sea defense agreements."
     },
     {
       "source": "BleepingComputer",
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-      "published": "2026-11-26T21:06:22+00:00",
-      "summary": "OpenAI fixed a bug that incorrectly discounted usage for GPT-6. 2 Astra."
-    },
-    {
-      "source": "The Hacker News",
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "published": "2026-11-26T19:39:57+00:00",
-      "summary": "Millions of NGINX services and numerous browser extensions are currently at risk from various cyber threats. These findings underscore the danger of malicious software and compromised user accounts."
+      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+      "published": "2026-11-27T15:09:40+00:00",
+      "summary": "The US Air Force’s Cloud One computing platform was reportedly breached by hackers. This incident is part of a recent series of cyberattacks targeting multiple US government agencies."
     },
     {
       "source": "BleepingComputer",
-      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-      "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-      "published": "2026-11-26T17:58:42+00:00",
-      "summary": "NordVPN has launched its 2026 Black Friday promotion. Users can receive up to 78% off on VPN plans, along with three months of additional service."
+      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
+      "published": "2026-11-27T15:00:10+00:00",
+      "summary": "Forgotten or unmanaged virtual machines and servers create dangerous security gaps. Organizations are advised to use centralized management and automation to minimize these risks."
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
+      "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
+      "published": "2026-11-27T14:22:06+00:00",
+      "summary": "Malwarebytes is offering a 50% discount on various security software subscriptions, including antivirus and identity protection services, as part of its Black Friday 2026 promotion."
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+      "published": "2026-11-27T11:49:34+00:00",
+      "summary": "Attackers are distributing a remote access trojan called Vinci RAT through a malicious Microsoft Store application. This malware allows attackers to take full control of infected systems."
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft removes WSUS server role in Windows Server 2028",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
+      "published": "2026-11-27T11:18:36+00:00",
+      "summary": "Microsoft has announced that it will remove the Windows Server Update Services (WSUS) role in the upcoming release of Windows Server 2028."
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
+      "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
+      "published": "2026-11-27T11:00:00+00:00",
+      "summary": "Recent cybersecurity events include ransomware controversies, a breach of USDA payment systems, and a cyberattack against the firm Radware."
+    },
+    {
+      "source": "The Hacker News",
+      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+      "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+      "published": "2026-11-27T10:32:18+00:00",
+      "summary": "Traditional security metrics often fail to provide real-time visibility into an organization's actual threat landscape. Experts suggest moving beyond superficial status updates to better counter AI-powered attacks."
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Drupal warns of new site takeover flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+      "published": "2026-11-27T10:10:15+00:00",
+      "summary": "Drupal has issued a warning regarding a new, actively exploited vulnerability that allows attackers to hijack unpatched websites. Site administrators are urged to apply updates immediately."
     }
   ]
 }
