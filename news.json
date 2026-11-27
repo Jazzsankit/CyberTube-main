@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-11-27T07:33:38.434041+00:00",
+  "stories": [
+    {
+      "source": "The Hacker News",
+      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+      "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+      "published": "2026-11-27T06:04:20+00:00",
+      "summary": "Switzerland reported its first confirmed AI-assisted cyberattacks on critical infrastructure. While no major disruptions occurred, the event highlights the growing threat of AI in targeting essential services."
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+      "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+      "published": "2026-11-27T05:48:20+00:00",
+      "summary": "A zero-day vulnerability in the Cacti network monitoring tool allows attackers to execute unauthorized commands remotely. This flaw can be triggered by unauthenticated users, posing a significant security risk."
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
+      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
+      "published": "2026-11-26T21:06:22+00:00",
+      "summary": "OpenAI fixed a bug that incorrectly discounted usage for GPT-6. 2 Astra."
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+      "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+      "published": "2026-11-26T19:39:57+00:00",
+      "summary": "Millions of NGINX services and numerous browser extensions are currently at risk from various cyber threats. These findings underscore the danger of malicious software and compromised user accounts."
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
+      "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
+      "published": "2026-11-26T17:58:42+00:00",
+      "summary": "NordVPN has launched its 2026 Black Friday promotion. Users can receive up to 78% off on VPN plans, along with three months of additional service."
+    }
+  ]
+}

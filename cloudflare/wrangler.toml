@@ -1,0 +1,11 @@
+name = "cyberkhabar-news-api"
+main = "worker.js"
+compatibility_date = "2026-11-27"
+workers_dev = true
+
+[triggers]
+crons = ["30 1 * * *"]
+
+[[kv_namespaces]]
+binding = "NEWS_CACHE"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"

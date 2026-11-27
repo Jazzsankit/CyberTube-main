@@ -1,0 +1,5 @@
+Pillow
+feedparser
+edge-tts
+google-genai
+imageio-ffmpeg

@@ -1,0 +1,1 @@
+window.CYBERKHABAR_API_BASE = "";
