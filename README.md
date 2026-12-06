@@ -78,3 +78,6 @@ The Worker source is `cloudflare/worker.js`. It requires:
 Configure these in the Cloudflare dashboard. The Gemini key belongs in the Worker secret only—not in `news-config.js`, the Pages files, or GitHub. See [CLOUDFLARE.md](CLOUDFLARE.md) for deployment details.
 
 The daily schedule updates news only; it does not generate videos. The manual check button can refresh the news, with a 15-minute cooldown.
+
+## Deployed url
+https://cybertube-main.gupta-ankit78611.workers.dev/
